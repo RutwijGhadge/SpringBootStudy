@@ -4,7 +4,7 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 @Component
-@Scope("request")
+@Scope("session")
 public class Student {
 
     public Student() {
@@ -20,4 +20,6 @@ public class Student {
 
 /*
 Request Scope : New Bean/Instance is Created for each HTTP request.
+Session Scope : for each session new bean is created , one session can have multiple API Requests .
+Note : we can change the HTTP session from cookies in postman
  */
