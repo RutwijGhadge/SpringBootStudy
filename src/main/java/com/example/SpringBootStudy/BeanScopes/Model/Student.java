@@ -22,4 +22,7 @@ public class Student {
 Request Scope : New Bean/Instance is Created for each HTTP request.
 Session Scope : for each session new bean is created , one session can have multiple API Requests .
 Note : we can change the HTTP session from cookies in postman
+
+When a bean depends on another bean with a scope that prevents immediate instantiation, a proxy is created to allow the dependent bean to be
+instantiated without a delay.
  */
